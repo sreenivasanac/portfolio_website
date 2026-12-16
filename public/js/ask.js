@@ -98,8 +98,8 @@
       cites: [['Review Sieve', 'pj-reviewsieve']],
     },
     {
-      keys: ['deskrecall', 'macos', 'swift', 'window', 'windows', 'apartment', 'three', 'threejs', '3d', 'webgl', 'sandhya', 'sandhyavandanam', 'mantra', 'mantras', 'pwa'],
-      a: 'Three recent builds outside AI. DeskRecall is a macOS menu bar app in Swift that restores your window layout for whichever displays are connected. Spruce Apartment 3D is a walkable, to-scale Three.js model of an apartment with every surface drawn procedurally. Sandhyāvandanam is a web app that guides practitioners through the practice step by step, with mantras in the script of their choice.',
+      keys: ['deskrecall', 'macos', 'swift', 'window', 'windows', 'apartment', 'three', 'threejs', '3d', 'webgl', 'sandhya', 'sandhyavandanam', 'mantra', 'mantras', 'pwa', 'iphone', 'ios'],
+      a: 'Three recent builds outside AI. DeskRecall is a macOS menu bar app in Swift that restores your window layout for whichever displays are connected. Spruce Apartment 3D is a walkable, to-scale Three.js model of an apartment with every surface drawn procedurally. Sandhyāvandanam is a web, iPhone and Android app (on the App Store and Google Play) that guides practitioners through the practice step by step, with mantras in the script of their choice.',
       cites: [['DeskRecall', 'pj-deskrecall'], ['Spruce Apartment 3D', 'pj-apartment'], ['Sandhyāvandanam', 'pj-sandhya']],
     },
     {
