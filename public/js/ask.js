@@ -93,6 +93,12 @@
       next: ['tell me about callenvoy', 'Which agent systems have you built?'],
     },
     {
+      keys: ['triage', 't3', 't3code', 'sidebar'],
+      a: 'Triage is a calmer custom frontend for the T3 Code desktop app. It lists threads waiting on you first under Needs you, shows the agent\'s question or approval command on the second line, and moves hover actions like Settle and Snooze behind a single ⋯ menu with ⌘. keyboard shortcuts. Themes keep controlling colors and fonts while a CSS layer locks the layout.',
+      cites: [['Triage (T3 Code sidebar)', 'pj-t3-triage']],
+      next: ['tell me about callenvoy', 'Which agent systems have you built?'],
+    },
+    {
       keys: ['review', 'reviews', 'sieve', 'yelp', 'tripadvisor', 'trustpilot', 'rating', 'ratings', 'fake'],
       a: 'Review Sieve reads a business\'s reviews on Google Maps, Yelp, Tripadvisor and Trustpilot and has models judge each one, so you get an honest rating and the problems to watch for. A cheap model tags every review and an expensive one reads only the genuine ones, which keeps a run low-cost.',
       cites: [['Review Sieve', 'pj-reviewsieve']],
@@ -145,7 +151,7 @@
     },
     {
       keys: ['project', 'projects', 'built', 'build', 'portfolio', 'side', 'demo', 'demos', 'github', 'code', 'show'],
-      a: "Eleven are on this page. The ones I'd open first are CallEnvoy for voice agents that make phone calls, Namesmith Agents for multi-agent orchestration, and Review Sieve for a model-judged review pipeline.",
+      a: "Twelve are on this page. The ones I'd open first are CallEnvoy for voice agents that make phone calls, Namesmith Agents for multi-agent orchestration, and Review Sieve for a model-judged review pipeline.",
       cites: [['All projects', 'projects'], ['CallEnvoy', 'pj-callenvoy'], ['Namesmith Agents', 'pj-namesmith'], ['Review Sieve', 'pj-reviewsieve']],
     },
     {
@@ -201,6 +207,8 @@
       'tell me about callenvoy': 'pj-callenvoy',
       'tell me about eklavya': 'pj-eklavya',
       'have you built an android app': 'pj-eklavya',
+      'tell me about triage': 'pj-t3-triage',
+      'tell me about t3 code': 'pj-t3-triage',
       'how does review sieve work': 'pj-reviewsieve',
       'have you built a macos app': 'pj-deskrecall',
       'what is Sandhyāvandanam': 'pj-deskrecall',
