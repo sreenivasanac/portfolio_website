@@ -99,6 +99,12 @@
       next: ['tell me about callenvoy', 'Which agent systems have you built?'],
     },
     {
+      keys: ['vikalpa', 'decision', 'decisions', 'cards', 'card', 'chatgpt', 'plannotator', 'option', 'options'],
+      a: 'Vikalpa gives coding agents interactive decision cards: choices with charts, rankings, budgets, forms, proof and plans, answered inline in the agent\'s thread instead of in prose. It is an MCP App server that works in T3 Code, Claude Code, Claude desktop and ChatGPT. Agents send data and the card draws bars, line charts, comparison tables, flow diagrams, timelines, what-if sliders and swatches. Answers can be picks, rankings, ratings, budget splits, a point on a trade-off chart or this-or-that pairs. It runs locally and sends nothing to the internet. "Vikalpa" is Sanskrit for "option".',
+      cites: [['Vikalpa (decision cards)', 'pj-vikalpa']],
+      next: ['tell me about triage', 'Which agent systems have you built?'],
+    },
+    {
       keys: ['review', 'reviews', 'sieve', 'yelp', 'tripadvisor', 'trustpilot', 'rating', 'ratings', 'fake'],
       a: 'Review Sieve reads a business\'s reviews on Google Maps, Yelp, Tripadvisor and Trustpilot and has models judge each one, so you get an honest rating and the problems to watch for. A cheap model tags every review and an expensive one reads only the genuine ones, which keeps a run low-cost.',
       cites: [['Review Sieve', 'pj-reviewsieve']],
@@ -209,6 +215,8 @@
       'have you built an android app': 'pj-eklavya',
       'tell me about triage': 'pj-t3-triage',
       'tell me about t3 code': 'pj-t3-triage',
+      'tell me about vikalpa': 'pj-vikalpa',
+      'what are decision cards': 'pj-vikalpa',
       'how does review sieve work': 'pj-reviewsieve',
       'have you built a macos app': 'pj-deskrecall',
       'what is Sandhyāvandanam': 'pj-deskrecall',
