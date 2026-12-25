@@ -99,7 +99,7 @@
       next: ['tell me about callenvoy', 'Which agent systems have you built?'],
     },
     {
-      keys: ['vikalpa', 'decision', 'decisions', 'cards', 'card', 'chatgpt', 'plannotator', 'option', 'options'],
+      keys: ['vikalpa', 'decision', 'decisions', 'cards', 'card', 'chatgpt', 'plannotator'],
       a: 'Vikalpa gives coding agents interactive decision cards: choices with charts, rankings, budgets, forms, proof and plans, answered inline in the agent\'s thread instead of in prose. It is an MCP App server that works in T3 Code, Claude Code, Claude desktop and ChatGPT. Agents send data and the card draws bars, line charts, comparison tables, flow diagrams, timelines, what-if sliders and swatches. Answers can be picks, rankings, ratings, budget splits, a point on a trade-off chart or this-or-that pairs. It runs locally and sends nothing to the internet. "Vikalpa" is Sanskrit for "option".',
       cites: [['Vikalpa (decision cards)', 'pj-vikalpa']],
       next: ['tell me about triage', 'Which agent systems have you built?'],
