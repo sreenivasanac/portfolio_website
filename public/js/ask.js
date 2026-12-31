@@ -105,9 +105,9 @@
       next: ['tell me about triage', 'Which agent systems have you built?'],
     },
     {
-      keys: ['review', 'reviews', 'sieve', 'yelp', 'tripadvisor', 'trustpilot', 'rating', 'ratings', 'fake'],
-      a: 'Review Sieve reads a business\'s reviews on Google Maps, Yelp, Tripadvisor and Trustpilot and has models judge each one, so you get an honest rating and the problems to watch for. A cheap model tags every review and an expensive one reads only the genuine ones, which keeps a run low-cost.',
-      cites: [['Review Sieve', 'pj-reviewsieve']],
+      keys: ['review', 'reviews', 'hamsa', 'sieve', 'yelp', 'tripadvisor', 'trustpilot', 'rating', 'ratings', 'fake'],
+      a: 'Hamsa Reviews (it used to be called Review Sieve) reads a business\'s reviews on Google Maps, Yelp, Tripadvisor, Trustpilot and Reddit and writes a short brief: what its genuine reviews warn about, what rating they support, and what to ask before you commit. A small model labels every review and a larger one reads only the genuine ones, which keeps a run low-cost.',
+      cites: [['Hamsa Reviews', 'pj-hamsareviews']],
     },
     {
       keys: ['deskrecall', 'macos', 'swift', 'window', 'windows', 'apartment', 'three', 'threejs', '3d', 'webgl', 'sandhya', 'sandhyavandanam', 'mantra', 'mantras', 'pwa', 'iphone', 'ios'],
@@ -157,8 +157,8 @@
     },
     {
       keys: ['project', 'projects', 'built', 'build', 'portfolio', 'side', 'demo', 'demos', 'github', 'code', 'show'],
-      a: "Thirteen are on this page. The ones I'd open first are CallEnvoy for voice agents that make phone calls, Namesmith Agents for multi-agent orchestration, and Review Sieve for a model-judged review pipeline.",
-      cites: [['All projects', 'projects'], ['CallEnvoy', 'pj-callenvoy'], ['Namesmith Agents', 'pj-namesmith'], ['Review Sieve', 'pj-reviewsieve']],
+      a: "Thirteen are on this page. The ones I'd open first are CallEnvoy for voice agents that make phone calls, Namesmith Agents for multi-agent orchestration, and Hamsa Reviews for a model-judged review pipeline.",
+      cites: [['All projects', 'projects'], ['CallEnvoy', 'pj-callenvoy'], ['Namesmith Agents', 'pj-namesmith'], ['Hamsa Reviews', 'pj-hamsareviews']],
     },
     {
       // Keep these few and generic: every extra word here can outvote a specific topic above.
@@ -217,7 +217,7 @@
       'tell me about t3 code': 'pj-t3-triage',
       'tell me about vikalpa': 'pj-vikalpa',
       'what are decision cards': 'pj-vikalpa',
-      'how does review sieve work': 'pj-reviewsieve',
+      'how does hamsa reviews work': 'pj-hamsareviews',
       'have you built a macos app': 'pj-deskrecall',
       'what is Sandhyāvandanam': 'pj-deskrecall',
       'what is sandhyavandanam': 'pj-deskrecall',
